@@ -403586,7 +403586,7 @@
     {
       "type": "Feature",
       "properties": {
-        "fid": 33,
+        "fid": 34,
         "ra_num": 34,
         "ra": "Arapoanga",
         "num_ra": "XXXIV",
@@ -403640,9 +403640,9 @@
       "id": 33
     }
   ],
-  "totalFeatures": 33,
-  "numberMatched": 33,
-  "numberReturned": 33,
+  "totalFeatures": 34,
+  "numberMatched": 34,
+  "numberReturned": 34,
   "timeStamp": "2025-09-10T12:41:40.602Z",
   "crs": {
     "type": "name",
