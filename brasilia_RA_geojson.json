@@ -403585,8 +403585,10 @@
     },
     {
       "type": "Feature",
+      "geometry_name": "the_geom",
       "properties": {
         "fid": 34,
+        "id": 34,
         "ra_num": 34,
         "ra": "Arapoanga",
         "num_ra": "XXXIV",
@@ -403595,6 +403597,7 @@
         "RA_leg": "RA XXXIV"
       },
       "geometry": {
+        "type": "Polygon",
         "coordinates": [
           [
             [
@@ -403634,8 +403637,7 @@
               -15.64773069167363
             ]
           ]
-        ],
-        "type": "Polygon"
+        ]
       },
       "id": 33
     }
